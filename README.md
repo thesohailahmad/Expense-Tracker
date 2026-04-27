@@ -16,8 +16,7 @@ A command-line Expense Tracker application built with Python.
 - JSON (file handling)
 
 ## 🚀 How to Run
-## 📂 Project Structure
-expense_tracker.py
+python expense_tracker.py 
 ## 💡 What I Learned
 - Functions
 - Lists and Dictionaries
